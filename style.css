@@ -1,0 +1,10 @@
+@import "tailwindcss";
+.inter {
+  font-family: "Inter", sans-serif;
+}
+.active {
+  background-color: green;
+}
+.hide {
+  display: none;
+}
