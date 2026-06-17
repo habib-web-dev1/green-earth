@@ -111,8 +111,12 @@ Data is fetched from the [Programming Hero Open API](https://openapi.programming
 
 ## 📄 License
 
-This project is open source and available under the [MIT License](LICENSE).
+This project is open source and available for portfolio and demonstration purposes.
 
 ---
+
+<div align="center">
+  Built with ❤️ by <a href="https://github.com/habib-web-dev1">Ahsan Habib</a>
+</div>
 
 > _"The best time to plant a tree was 20 years ago. The second best time is now."_
